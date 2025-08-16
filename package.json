@@ -1,0 +1,22 @@
+{
+  "name": "ai-todo-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "postinstall": "echo postinstall done",
+    "drizzle:generate": "drizzle-kit generate",
+    "drizzle:migrate": "drizzle-kit migrate",
+    "drizzle:studio": "drizzle-kit studio",
+    "db:push": "pnpm run drizzle:generate && pnpm run drizzle:migrate",
+    "start": "node src/agent.js"
+  },
+  "dependencies": {
+    "openai": "^4.8.0",
+    "drizzle-orm": "^1.2.0",
+    "drizzle-kit": "^1.0.0",
+    "pg": "^8.11.0",
+    "readline-sync": "^1.4.10",
+    "dotenv": "^16.0.3"
+  }
+}
